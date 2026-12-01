@@ -1,0 +1,7 @@
+# Local Python environment and bytecode
+.venv/
+__pycache__/
+*.py[cod]
+
+# Finder metadata
+.DS_Store
